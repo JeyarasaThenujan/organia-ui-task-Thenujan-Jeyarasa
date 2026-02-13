@@ -148,6 +148,7 @@ export const ProductForm = () => {
         // --- Product Validation ---
         checkRequired('productName', 'Product Name');
         checkRequired('productType', 'Product Type');
+        checkRequired('description', 'Description');
         checkPositiveNumber('quantity', 'Quantity');
         checkPositiveNumber('number', 'Number'); // Added validation for 'number'
         checkPositiveNumber('totalValue', 'Total Value');

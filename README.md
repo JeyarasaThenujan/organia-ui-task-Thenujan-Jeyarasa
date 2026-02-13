@@ -1,36 +1,66 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Organia UI Task - Product Dispatch System
 
-## Getting Started
+This is a modern, responsive web application built for managing product dispatch details. It features a multi-tab form system, interactive map integration for location selection, and robust validation logic.
 
-First, run the development server:
+## Features
+
+- **Multi-Tab Form Layout**: Efficiently manage multiple product entries (T 01, T 02, etc.) within a single interface.
+- **Interactive Map Integration**: Powered by Leaflet, allowing users to pin exact locations for both sender and receiver.
+- **Comprehensive Validation**: Real-time validation for contact details, addresses, and product specifications.
+- **Modern UI/UX**: Built with Tailwind CSS 4, featuring a clean, professional aesthetic with smooth transitions and feedback modals.
+- **Responsive Design**: Fully optimized for various screen sizes, from desktop to mobile.
+
+##  screenshots
+
+| Home Dashboard | Form Validation |
+| :---: | :---: |
+| ![Home](public/screenshots/home.png) | ![Validation 1](public/screenshots/validation.png) |
+| **Validation Details** | **Field Validation** |
+| ![Validation 2](public/screenshots/validation2.png) | ![Validation 3](public/screenshots/validation3.png) |
+
+## Tech Stack
+
+- **Framework**: [Next.js 15+](https://nextjs.org/) (App Router)
+- **Library**: [React 19](https://react.dev/)
+- **Styling**: [Tailwind CSS 4](https://tailwindcss.com/)
+- **Icons**: [Lucide React](https://lucide.dev/)
+- **Maps**: [Leaflet](https://leafletjs.com/) & [React Leaflet](https://react-leaflet.js.org/)
+- **Utilities**: `clsx`, `tailwind-merge`
+
+##  Getting Started
+
+First, install the dependencies:
+
+```bash
+npm install
+```
+
+Then, run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+##  Project Structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```text
+src/
+├── app/            # Next.js App Router (Layouts, Pages)
+├── components/     # UI Components
+│   ├── common/     # Reusable UI elements (Buttons, Modals)
+│   ├── features/   # Feature-specific components (Map, ProductForm)
+│   ├── layout/     # Structural components (Navbar, Sidebar)
+│   └── ui/         # Basic UI primitives (Tabs)
+├── layouts/        # Page layout wrappers
+├── lib/            # Utility functions
+├── types/          # TypeScript definitions
+└── pages/          # Home page implementation
+```
 
-## Learn More
+## Scripts
 
-To learn more about Next.js, take a look at the following resources:
+- `npm run dev`: Starts the development server.
+- `npm run build`: Builds the application for production.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
